@@ -1,0 +1,2 @@
+/Users/mac/Development/Route_courses/face_book_c14/android/app/.cxx/Debug/4sz266c4/x86_64/CMakeFiles/edit_cache.dir
+/Users/mac/Development/Route_courses/face_book_c14/android/app/.cxx/Debug/4sz266c4/x86_64/CMakeFiles/rebuild_cache.dir
